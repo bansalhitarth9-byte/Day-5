@@ -1,0 +1,111 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:#050505;
+color:white;
+}
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background-image:
+radial-gradient(#ffffff 1px,transparent 1px),
+radial-gradient(#b14cff 1px,transparent 1px);
+background-size:60px 60px,120px 120px;
+opacity:.35;
+animation:stars 25s linear infinite;
+pointer-events:none;
+}
+
+@keyframes stars{
+0%{
+transform:translateY(0);
+}
+100%{
+transform:translateY(120px);
+}
+}
+
+.container{
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.card{
+width:100%;
+max-width:420px;
+padding:35px;
+text-align:center;
+background:rgba(18,18,18,.92);
+border:2px solid #8a2be2;
+border-radius:25px;
+box-shadow:
+0 0 20px #8a2be2,
+0 0 45px rgba(138,43,226,.5);
+animation:fade .8s ease;
+backdrop-filter:blur(10px);
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+font-size:34px;
+color:#d9b3ff;
+text-shadow:
+0 0 10px #8a2be2,
+0 0 25px #8a2be2;
+margin-bottom:15px;
+}
+
+.subtitle{
+color:#dddddd;
+line-height:1.8;
+font-size:17px;
+margin-bottom:25px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:40px;
+background:#8a2be2;
+color:white;
+font-size:17px;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 0 20px #8a2be2;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 0 35px #bb86fc;
+}
+
+button:active{
+transform:scale(.96);
+}
